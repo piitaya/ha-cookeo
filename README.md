@@ -7,7 +7,7 @@ Home Assistant integration for the Moulinex Cookeo multicookers and Companion co
 
 ## Switching to Moulinex
 
-Moulinex is a separate integration, so nothing is moved over on its own. It works with the same account.
+Moulinex is a separate integration, so nothing is moved over on its own. It works with the same account. It needs Home Assistant 2026.11 or later.
 
 1. Go to **Settings → Devices & services**, select **Cookeo** and delete it.
 2. Remove Cookeo from the Marketplace and restart Home Assistant.

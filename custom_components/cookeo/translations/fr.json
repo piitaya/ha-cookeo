@@ -148,7 +148,7 @@
   "issues": {
     "replaced_by_moulinex": {
       "title": "Cookeo est remplacée par l'intégration Moulinex",
-      "description": "L'intégration Cookeo n'est plus maintenue et ne recevra plus de mise à jour. L'intégration Moulinex la remplace et fonctionne avec le même compte.\n\nPour changer, supprimez l'intégration Cookeo, puis [ouvrez Moulinex dans le Marketplace]({moulinex_url}) ou recherchez-la, installez-la et ajoutez-la avec votre compte. Les entités sont recréées : leur historique n'est pas conservé, et les automatisations et tableaux de bord qui les utilisent doivent être mis à jour."
+      "description": "L'intégration Cookeo n'est plus maintenue et ne recevra plus de mise à jour. L'intégration Moulinex la remplace et fonctionne avec le même compte. Elle nécessite Home Assistant 2026.11 ou plus récent.\n\nPour changer, supprimez l'intégration Cookeo, puis [ouvrez Moulinex dans le Marketplace]({moulinex_url}) ou recherchez-la, installez-la et ajoutez-la avec votre compte. Les entités sont recréées : leur historique n'est pas conservé, et les automatisations et tableaux de bord qui les utilisent doivent être mis à jour."
     }
   },
   "exceptions": {
