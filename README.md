@@ -7,11 +7,12 @@ Home Assistant integration for the Moulinex Cookeo multicookers and Companion co
 
 ## Switching to Moulinex
 
-Moulinex is a separate integration, so nothing is moved over on its own. It works with the same account and is available in HACS without adding a custom repository.
+Moulinex is a separate integration, so nothing is moved over on its own. It works with the same account.
 
 1. Go to **Settings → Devices & services**, select **Cookeo** and delete it.
-2. Remove Cookeo from HACS and restart Home Assistant.
-3. Install [Moulinex](https://github.com/piitaya/ha-moulinex#installation) and add it with the account you used for Cookeo.
+2. Remove Cookeo from the Marketplace and restart Home Assistant.
+3. Search for **Moulinex** in the Marketplace and install it.
+4. Add it with the account you used for Cookeo.
 
 The entities are created again. Their history is not kept, and the automations and dashboards that use them need to be updated. A few things changed:
 
