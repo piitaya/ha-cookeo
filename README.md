@@ -1,6 +1,25 @@
 # Cookeo for Home Assistant
 
+> [!WARNING]
+> This integration is replaced by [Moulinex](https://github.com/piitaya/ha-moulinex) and is no longer maintained. Version 1.5.0 is the last one. See [Switching to Moulinex](#switching-to-moulinex).
+
 Home Assistant integration for the Moulinex Cookeo multicookers and Companion cooking robots connected to Wi-Fi. It goes through the same cloud as the Moulinex app, so the appliance must already be set up in that app.
+
+## Switching to Moulinex
+
+Moulinex is a separate integration, so nothing is moved over on its own. It works with the same account. It needs Home Assistant 2026.11 or later.
+
+1. Go to **Settings → Devices & services**, select **Cookeo** and delete it.
+2. Remove Cookeo from the Marketplace and restart Home Assistant.
+3. Search for **Moulinex** in the Marketplace and install it.
+4. Add it with the account you used for Cookeo.
+
+The entities are created again. Their history is not kept, and the automations and dashboards that use them need to be updated. A few things changed:
+
+- **Remaining time** and **Target temperature** no longer exist. **Cooking end** gives the time at which the program ends.
+- **Cooking started**, **Estimated end**, **Step** and **Connection** are now called **Cooking start**, **Cooking end**, **Recipe step** and **Connectivity**.
+- The sensors are unavailable while the appliance is turned off, instead of showing **Off**.
+- The account is set up once and all its appliances are added, instead of one setup per appliance.
 
 ## Supported appliances
 

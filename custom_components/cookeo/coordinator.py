@@ -145,9 +145,11 @@ class CookeoCoordinator(DataUpdateCoordinator[CookeoData]):
     def _async_update_firmware(self) -> None:
         """Show the new firmware version on the device page."""
         device_registry = dr.async_get(self.hass)
-        if device := device_registry.async_get_device(
-            identifiers={(DOMAIN, self.appliance.thing_uuid)}
+        identifier = (DOMAIN, self.appliance.thing_uuid)
+        for device in dr.async_entries_for_config_entry(
+            device_registry, self.config_entry.entry_id
         ):
-            device_registry.async_update_device(
-                device.id, sw_version=self.data.shadow.firmware.ui_version
-            )
+            if identifier in device.identifiers:
+                device_registry.async_update_device(
+                    device.id, sw_version=self.data.shadow.firmware.ui_version
+                )

@@ -145,6 +145,12 @@
       }
     }
   },
+  "issues": {
+    "replaced_by_moulinex": {
+      "title": "Cookeo is replaced by the Moulinex integration",
+      "description": "The Cookeo integration is no longer maintained and will not get any more updates. The Moulinex integration replaces it and works with the same account. It needs Home Assistant 2026.11 or later.\n\nTo switch, delete the Cookeo integration, then [open Moulinex in the Marketplace]({moulinex_url}) or search for it there, install it and add it with your account. The entities are created again, so their history is not kept and the automations and dashboards that use them need to be updated."
+    }
+  },
   "exceptions": {
     "connection_failed": {
       "message": "Could not connect to the SEB cloud: {error}"
