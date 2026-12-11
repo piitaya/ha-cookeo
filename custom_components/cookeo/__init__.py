@@ -7,7 +7,12 @@ from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import ConfigEntryNotReady
 from homeassistant.helpers import issue_registry as ir
 
-from .const import DOMAIN, REPLACED_ISSUE_ID, REPLACED_LEARN_MORE_URL
+from .const import (
+    DOMAIN,
+    MOULINEX_MARKETPLACE_URL,
+    REPLACED_ISSUE_ID,
+    REPLACED_LEARN_MORE_URL,
+)
 from .coordinator import CookeoConfigEntry, CookeoCoordinator
 from .lib import CookeoError
 
@@ -27,6 +32,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: CookeoConfigEntry) -> bo
         learn_more_url=REPLACED_LEARN_MORE_URL,
         severity=ir.IssueSeverity.WARNING,
         translation_key=REPLACED_ISSUE_ID,
+        translation_placeholders={"moulinex_url": MOULINEX_MARKETPLACE_URL},
     )
     coordinator = CookeoCoordinator(hass, entry)
     try:
